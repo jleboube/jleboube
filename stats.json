@@ -1,0 +1,36 @@
+{
+  "user": "jleboube",
+  "publicRepos": 89,
+  "allTime": 2398,
+  "lastYear": 1540,
+  "longest": 25,
+  "current": 0,
+  "since": 2014,
+  "updated": "2026-12-12T05:55:14.587Z",
+  "topLanguages": [
+    {
+      "name": "TypeScript",
+      "share": 53.99
+    },
+    {
+      "name": "Python",
+      "share": 22.03
+    },
+    {
+      "name": "JavaScript",
+      "share": 16.33
+    },
+    {
+      "name": "Swift",
+      "share": 3.41
+    },
+    {
+      "name": "Shell",
+      "share": 2.24
+    },
+    {
+      "name": "Go",
+      "share": 0.97
+    }
+  ]
+}
