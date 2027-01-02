@@ -24,7 +24,7 @@ I've spent 20+ years in tech, from the help desk to AI ops. These days I'm a Sr 
 
 ## What I'm shipping
 
-- 💡 **[Ideabot](https://ideabot.leboube.ai)** ![Live](assets/badges/status-live.svg)<br/>The daily record of what people actually do with AI agents: the top 5 real use cases every morning, each with the result, a prompt to copy and the source.
+- 💡 **[Ideabot](https://getideabot.com)** ![Live](assets/badges/status-live.svg)<br/>The daily record of what people actually do with AI agents: the top 5 real use cases every morning, each with the result, a prompt to copy and the source.
 - 🟧 **[Pop a Pixel](https://popapixel.com)** ![Live](assets/badges/status-live.svg)<br/>A daily picture puzzle. Start from a blurry mosaic, pop only the tiles you choose, and name the picture in as few pops as you can.
 - ⚾ **[Third Base Math](https://thirdbasemath.com)** ![Live](assets/badges/status-live.svg)<br/>Turns a GameChanger season export into printable steal, bunt and send-or-hold cards for youth, high school and travel coaches. Runs in the browser and uploads nothing.
 - 📒 **[Agent Ledger for Jira](https://marketplace.atlassian.com/apps/2416986037/agent-ledger-ai-coding-agent-analytics-for-jira)** ![Atlassian Marketplace](assets/badges/status-marketplace.svg)<br/>Shows which Jira work items AI coding agents handled, how their pull requests held up, and what each item cost.
